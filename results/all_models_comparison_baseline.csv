@@ -1,0 +1,7 @@
+model,type,accuracy,top5_accuracy,f1,precision,recall,rice_acc,tomato_acc,time_per_img_ms,params_M,train_time_min,best_epoch
+deit_small_patch16_224,Transformer,0.9843,0.9954,0.9824,0.9822,0.9829,0.9582,0.9927,1.89,21.7,66.7,35
+densenet121,CNN,0.9825,0.9996,0.9809,0.98,0.9822,0.9647,0.9882,4.6,7,124.2,42
+efficientnet_b4,CNN,0.9855,0.9991,0.9841,0.9838,0.9846,0.9663,0.9916,2.56,17.6,165.1,43
+resnet50,CNN,0.9814,0.9999,0.98,0.9794,0.9809,0.963,0.9873,4.52,23.5,73.3,23
+swin_tiny_patch4_window7_224,Transformer,0.9864,0.9938,0.9857,0.985,0.9867,0.9772,0.9894,5.52,27.5,146.3,42
+vit_base_patch16_224,Transformer,0.9723,0.9989,0.9692,0.9685,0.9714,0.9429,0.9817,2.87,85.8,51.4,2
