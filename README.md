@@ -136,8 +136,6 @@ The project uses:
 crop-disease-detection/
 │
 ├── notebooks/
-├── models/
-├── feature_selection/
 ├── gradcam/
 ├── results/
 ├── requirements.txt
@@ -148,10 +146,10 @@ crop-disease-detection/
 
 #Links
 
-Dataset: https://www.kaggle.com/datasets/ananda2005/crop-disease-clean
-Models files: https://www.kaggle.com/datasets/ananda2005/crop-disease-models
-Extracted features: https://www.kaggle.com/datasets/ananda2005/crop-disease-features
-Feature Selections files: https://www.kaggle.com/datasets/ananda2005/crop-disease-features
+* Dataset: https://www.kaggle.com/datasets/ananda2005/crop-disease-clean
+* Models files: https://www.kaggle.com/datasets/ananda2005/crop-disease-models
+* Extracted features: https://www.kaggle.com/datasets/ananda2005/crop-disease-features
+* Feature Selections files: https://www.kaggle.com/datasets/ananda2005/crop-disease-features
 
 # Research Focus
 
